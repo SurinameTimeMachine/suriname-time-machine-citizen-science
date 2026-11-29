@@ -1,106 +1,151 @@
-import Image from 'next/image';
 import type { HomeLocale } from '../content/types';
 
-const eventCopy = {
+// Nieuwsblok op de homepage: terugblik op de lancering van Sranan Story
+// Collective (29 nov 2026), Geobuzz (17 nov) en de NDE-conferentie (26 nov).
+// Het anker #ssc-lancering blijft bestaan zodat oude links blijven werken.
+
+type NewsItem = {
+  date: string;
+  isoDate: string;
+  title: string;
+  text: string;
+  linkLabel: string;
+  href: string;
+};
+
+const newsCopy: Record<
+  HomeLocale,
+  {
+    label: string;
+    title: string;
+    intro: string;
+    sscLink: string;
+    earlierTitle: string;
+    items: NewsItem[];
+    allOutput: string;
+    allOutputHref: string;
+  }
+> = {
   nl: {
-    label: 'Kom erbij · 29 november 2026',
-    title: 'Lancering Sranan Story Collective',
+    label: 'Nieuws · november 2026',
+    title: 'Sranan Story Collective gelanceerd',
     intro:
-      'Samen met Suriname Time Machine lanceert Sranan Story Collective het nieuwe collectief. Kom langs voor een talkshow, ontmoetingen en een afsluitende borrel.',
-    date: 'Zondag 29 november 2026',
-    time: 'Inloop 14:00 · programma 14:15–17:30 uur',
-    location: 'Zandkasteel, Amsterdam-Zuidoost',
-    address: 'Bijlmerplein 888 · vlak bij station Bijlmer-ArenA',
-    signup: 'Meld je aan',
-    capacity: 'Maximaal 100 plaatsen · aanmelden via Google Forms',
-    more: 'Meer over het evenement',
-    flyer: 'Bekijk de flyer',
-    flyerAlt:
-      'Flyer voor de lancering van Sranan Story Collective op 29 november 2026 in Zandkasteel, Amsterdam-Zuidoost.',
+      'Op zondag 29 november lanceerden Sranan Story Collective en de Suriname Time Machine samen het collectief, in het Zandkasteel in Amsterdam-Zuidoost. Na een presentatie over de Suriname Time Machine vertelden bezoekers elkaar over een voorwerp dat hen met Suriname verbindt. Daarna volgden een talkshow en een borrel. Sranan Story Collective verzamelt en deelt verhalen over Surinaams erfgoed, samen met gemeenschappen in Nederland en Suriname.',
+    sscLink: 'Naar Sranan Story Collective',
+    earlierTitle: 'Eerder deze maand',
+    items: [
+      {
+        date: '17 november 2026',
+        isoDate: '2026-11-17',
+        title: 'Samen kaarten lezen op Geobuzz 2026',
+        text: 'Thunnis van Oort liet zien hoe de Suriname Time Machine bronnen over Suriname via plaatsen verbindt, wat dat opleverde op HackaLOD 2026, en hoe de annotatietool re:charted vanaf 2027 samen met gebruikers een citizen-sciencetool voor historische kaarten wordt.',
+        linkLabel: 'Bekijk de dia’s',
+        href: '/output/geobuzz-2026',
+      },
+      {
+        date: '26 november 2026',
+        isoDate: '2026-11-26',
+        title: 'Erfgoed en onderzoek op de NDE-conferentie',
+        text: 'Op de conferentie ‘Wie schrijft geschiedenis?’ van het Netwerk Digitaal Erfgoed in Utrecht sprak Thunnis van Oort met Julienne Fabias (Nationaal Archief Curaçao) en Lianne Leonora (Mongui Maduro Library). Zijn vraag: waar bewaren we wat onderzoekers en vrijwilligers aan erfgoed toevoegen, zoals koppelingen, transcripties en annotaties?',
+        linkLabel: 'Programma van de conferentie',
+        href: 'https://netwerkdigitaalerfgoed.nl/conferentie-wie-schrijft-geschiedenis/programma-26-november/',
+      },
+    ],
+    allOutput: 'Alle presentaties, publicaties en activiteiten',
+    allOutputHref: '/output',
   },
   en: {
-    label: 'Join us · 29 November 2026',
-    title: 'Sranan Story Collective launch',
+    label: 'News · November 2026',
+    title: 'Sranan Story Collective launched',
     intro:
-      'Sranan Story Collective is launching together with Suriname Time Machine. Join us for a talk show, networking and drinks.',
-    date: 'Sunday 29 November 2026',
-    time: 'Doors open 14:00 · programme 14:15–17:30',
-    location: 'Zandkasteel, Amsterdam-Zuidoost',
-    address: 'Bijlmerplein 888 · near Bijlmer-ArenA station',
-    signup: 'Sign up',
-    capacity: 'Limited to 100 places · register via Google Forms',
-    more: 'More about the event',
-    flyer: 'View the flyer (Dutch)',
-    flyerAlt:
-      'Dutch flyer for the Sranan Story Collective launch on 29 November 2026 at Zandkasteel, Amsterdam-Zuidoost.',
+      'On Sunday 29 November, Sranan Story Collective and the Suriname Time Machine launched the collective together at Zandkasteel in Amsterdam-Zuidoost. After a presentation on the Suriname Time Machine, visitors told each other about an object that connects them to Suriname. A talk show and drinks followed. Sranan Story Collective collects and shares stories about Surinamese heritage, together with communities in the Netherlands and Suriname.',
+    sscLink: 'Visit Sranan Story Collective',
+    earlierTitle: 'Earlier this month',
+    items: [
+      {
+        date: '17 November 2026',
+        isoDate: '2026-11-17',
+        title: 'Reading maps together at Geobuzz 2026',
+        text: 'Thunnis van Oort showed how the Suriname Time Machine connects sources on Suriname through places, what this produced at HackaLOD 2026, and how the annotation tool re:charted will become a citizen science tool for historical maps, built with its users from 2027 onwards.',
+        linkLabel: 'View the slides (Dutch)',
+        href: '/output/geobuzz-2026',
+      },
+      {
+        date: '26 November 2026',
+        isoDate: '2026-11-26',
+        title: 'Heritage and research at the NDE conference',
+        text: 'At the Dutch Digital Heritage Network conference ‘Who writes history?’ in Utrecht, Thunnis van Oort spoke with Julienne Fabias (National Archives of Curaçao) and Lianne Leonora (Mongui Maduro Library). His question: where do we keep what researchers and volunteers add to heritage, such as links, transcriptions and annotations?',
+        linkLabel: 'Conference programme (Dutch)',
+        href: 'https://netwerkdigitaalerfgoed.nl/conferentie-wie-schrijft-geschiedenis/programma-26-november/',
+      },
+    ],
+    allOutput: 'All presentations, publications and activities',
+    allOutputHref: '/en/output',
   },
 };
 
+const linkClass =
+  'inline-flex min-h-11 items-center underline decoration-teal-strong/60 underline-offset-4 hover:decoration-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink';
+
 export function EventAnnouncement({ locale }: { locale: HomeLocale }) {
-  const copy = eventCopy[locale];
+  const copy = newsCopy[locale];
 
   return (
     <section
       id="ssc-lancering"
-      aria-labelledby="ssc-launch-title"
+      aria-labelledby="news-title"
       className="bg-(--cream) px-4 py-10 sm:px-6 sm:py-14 lg:px-10"
     >
-      <div className="cut-corner mx-auto grid max-w-6xl gap-8 border border-ink/15 bg-white p-5 sm:p-8 md:grid-cols-[minmax(0,1fr)_220px] md:items-center lg:p-10">
-        <div className="min-w-0">
-          <p className="flag-label text-ink/80">{copy.label}</p>
-          <h2
-            id="ssc-launch-title"
-            className="mt-3 text-2xl leading-tight font-semibold text-ink sm:text-3xl"
-          >
-            {copy.title}
-          </h2>
-          <p className="mt-3 max-w-2xl text-base leading-7 text-ink/85">
-            {copy.intro}
-          </p>
-          <div className="mt-5 space-y-3 border-l-2 border-teal-bright pl-4 text-base leading-7">
-            <p>
-              <time dateTime="2026-11-29" className="block font-semibold">
-                {copy.date}
-              </time>
-              <span className="block">{copy.time}</span>
-            </p>
-            <p>
-              <span className="block font-semibold">{copy.location}</span>
-              <span className="block">{copy.address}</span>
-            </p>
-          </div>
-          <div className="mt-6 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-5">
-            <a
-              href="https://forms.gle/JXyYdhcaZqjm9niN7"
-              className="inline-flex min-h-12 w-full items-center justify-center gap-3 bg-ink px-6 py-3 font-semibold text-white! transition-colors hover:bg-teal-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink sm:w-auto"
-            >
-              {copy.signup}
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a
-              href="https://srananstorycollective.com/#save-the-date"
-              className="inline-flex min-h-11 items-center underline decoration-teal-strong/60 underline-offset-4 hover:decoration-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
-            >
-              {copy.more}
-            </a>
-          </div>
-          <p className="mt-3 text-sm leading-6 text-ink/80">{copy.capacity}</p>
-        </div>
-        <a
-          href="/images/ssc-lancering-29-november-2026.png"
-          className="mx-auto block w-full max-w-56 underline underline-offset-4 hover:decoration-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
+      <div className="cut-corner mx-auto max-w-6xl border border-ink/15 bg-white p-5 sm:p-8 lg:p-10">
+        <p className="flag-label text-ink/80">{copy.label}</p>
+        <h2
+          id="news-title"
+          className="mt-3 text-2xl leading-tight font-semibold text-ink sm:text-3xl"
         >
-          <Image
-            src="/images/ssc-lancering-29-november-2026.png"
-            alt={copy.flyerAlt}
-            width={1120}
-            height={1584}
-            sizes="224px"
-            className="h-auto w-full border border-ink/10"
-          />
-          <span className="mt-2 inline-flex min-h-11 items-center text-sm">
-            {copy.flyer}
+          {copy.title}
+        </h2>
+        <p className="mt-3 max-w-3xl text-base leading-7 text-ink/85">
+          {copy.intro}
+        </p>
+        <a
+          href="https://srananstorycollective.com"
+          className={`mt-2 ${linkClass}`}
+        >
+          {copy.sscLink}
+          <span aria-hidden="true" className="ml-1">
+            ↗
           </span>
+        </a>
+
+        <h3 className="mt-8 text-lg font-semibold text-ink">
+          {copy.earlierTitle}
+        </h3>
+        <ul className="mt-4 grid gap-6 md:grid-cols-2">
+          {copy.items.map((item) => (
+            <li
+              key={item.isoDate}
+              className="border-l-2 border-teal-bright pl-4 text-base leading-7"
+            >
+              <time
+                dateTime={item.isoDate}
+                className="block text-sm text-ink/80"
+              >
+                {item.date}
+              </time>
+              <span className="block font-semibold text-ink">{item.title}</span>
+              <span className="mt-1 block text-ink/85">{item.text}</span>
+              <a href={item.href} className={linkClass}>
+                {item.linkLabel}
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <a
+          href={copy.allOutputHref}
+          className="mt-8 inline-flex min-h-12 w-full items-center justify-center gap-3 bg-ink px-6 py-3 font-semibold text-white! transition-colors hover:bg-teal-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink sm:w-auto"
+        >
+          {copy.allOutput}
         </a>
       </div>
     </section>
