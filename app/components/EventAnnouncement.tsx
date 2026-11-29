@@ -30,7 +30,7 @@ const newsCopy: Record<
     label: 'Nieuws · november 2026',
     title: 'Sranan Story Collective gelanceerd',
     intro:
-      'Op zondag 29 november lanceerden Sranan Story Collective en de Suriname Time Machine samen het collectief, in het Zandkasteel in Amsterdam-Zuidoost. Na een presentatie over de Suriname Time Machine vertelden bezoekers elkaar over een voorwerp dat hen met Suriname verbindt. Daarna volgden een talkshow en een borrel. Sranan Story Collective verzamelt en deelt verhalen over Surinaams erfgoed, samen met gemeenschappen in Nederland en Suriname.',
+      'Op zondag 29 november lanceerden Sranan Story Collective en de Suriname Time Machine samen het collectief, in het Zandkasteel in Amsterdam-Zuidoost. Bezoekers brachten een voorwerp mee dat hen met Suriname verbindt, en daarover ontstonden meteen gesprekken. Zulke voorwerpen en de verhalen erachter vullen het officiële koloniale archief aan. In de talkshow ging het over de gaten in dat archief, en dus ook in de Suriname Time Machine, en over manieren om ze te vullen: vooral met mondelinge geschiedenis, maar ook met bijvoorbeeld dansliederen. Sranan Story Collective gaat daar samen met gemeenschappen in Nederland en Suriname mee aan de slag.',
     sscLink: 'Naar Sranan Story Collective',
     earlierTitle: 'Eerder deze maand',
     items: [
@@ -58,7 +58,7 @@ const newsCopy: Record<
     label: 'News · November 2026',
     title: 'Sranan Story Collective launched',
     intro:
-      'On Sunday 29 November, Sranan Story Collective and the Suriname Time Machine launched the collective together at Zandkasteel in Amsterdam-Zuidoost. After a presentation on the Suriname Time Machine, visitors told each other about an object that connects them to Suriname. A talk show and drinks followed. Sranan Story Collective collects and shares stories about Surinamese heritage, together with communities in the Netherlands and Suriname.',
+      'On Sunday 29 November, Sranan Story Collective and the Suriname Time Machine launched the collective together at Zandkasteel in Amsterdam-Zuidoost. Visitors brought an object that connects them to Suriname, and conversations started straight away. Such objects and the stories behind them complement the official colonial archive. The talk show discussed the gaps in that archive, and therefore also in the Suriname Time Machine, and ways to fill them: above all through oral history, but also through sources such as dance songs. Sranan Story Collective will take this up together with communities in the Netherlands and Suriname.',
     sscLink: 'Visit Sranan Story Collective',
     earlierTitle: 'Earlier this month',
     items: [
