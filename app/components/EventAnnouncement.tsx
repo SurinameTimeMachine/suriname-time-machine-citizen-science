@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import type { HomeLocale } from '../content/types';
 
 // Nieuwsblok op de homepage: terugblik op de lancering van Sranan Story
@@ -20,6 +21,7 @@ const newsCopy: Record<
     title: string;
     intro: string;
     sscLink: string;
+    photos: { src: string; width: number; height: number; caption: string }[];
     earlierTitle: string;
     items: NewsItem[];
     allOutput: string;
@@ -32,6 +34,36 @@ const newsCopy: Record<
     intro:
       'Op zondag 29 november lanceerden Sranan Story Collective en de Suriname Time Machine samen het collectief, in het Zandkasteel in Amsterdam-Zuidoost. Bezoekers brachten een voorwerp mee dat hen met Suriname verbindt, en daarover ontstonden meteen gesprekken. Zulke voorwerpen en de verhalen erachter vullen het officiële koloniale archief aan. In de talkshow onder leiding van Dewi van Leeuwen Sastromedjo spraken Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien Fooh en Uriël Sabajo over de gaten in dat archief, en dus ook in de Suriname Time Machine, en over manieren om ze te vullen: vooral met mondelinge geschiedenis, maar ook met bronnen als liederen, scheepsjournalen en hedendaagse kunst die reageert op het koloniale verleden. Sranan Story Collective gaat daar samen met gemeenschappen in Nederland en Suriname mee aan de slag. Sranan Story Collective en de Suriname Time Machine worden mogelijk gemaakt door het Huygens Instituut, de KNAW (Citizen Science Incubator), Stichting Pica en de KB.',
     sscLink: 'Naar Sranan Story Collective',
+    photos: [
+      {
+        src: '/images/ssc-lancering-2026/talkshow.webp',
+        width: 1400,
+        height: 686,
+        caption:
+          'Talkshow met (v.l.n.r.) Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien Fooh en Uriël Sabajo, onder leiding van Dewi van Leeuwen Sastromedjo (r).',
+      },
+      {
+        src: '/images/ssc-lancering-2026/mingoen-djasmadi.webp',
+        width: 1400,
+        height: 1050,
+        caption:
+          'Hariëtte Mingoen (l), voorzitter van STICHJI, en Lisa Djasmadi. Hariëtte toont oorbellen van Surinaams goud, een erfstuk van haar moeder.',
+      },
+      {
+        src: '/images/ssc-lancering-2026/brave-lalbahadoersing.webp',
+        width: 1400,
+        height: 1050,
+        caption:
+          'Ruben Brave (l) en Bikram Lalbahadoersing. Ruben toont een collage van zijn dochters met een pauwenbloem van Maria Sibylla Merian.',
+      },
+      {
+        src: '/images/ssc-lancering-2026/badloe-sjaarda.webp',
+        width: 1400,
+        height: 870,
+        caption:
+          'Sharmila Badloe en Jan Sjaarda. Jan stelde een boek samen met foto’s die zijn vader in Suriname maakte in de jaren 1950 en 1960.',
+      },
+    ],
     earlierTitle: 'Eerder deze maand',
     items: [
       {
@@ -60,6 +92,36 @@ const newsCopy: Record<
     intro:
       'On Sunday 29 November, Sranan Story Collective and the Suriname Time Machine launched the collective together at Zandkasteel in Amsterdam-Zuidoost. Visitors brought an object that connects them to Suriname, and conversations started straight away. Such objects and the stories behind them complement the official colonial archive. In the talk show hosted by Dewi van Leeuwen Sastromedjo, Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien Fooh and Uriël Sabajo discussed the gaps in that archive, and therefore also in the Suriname Time Machine, and ways to fill them: above all through oral history, but also through sources such as songs, ship’s logs and contemporary art responding to the colonial past. Sranan Story Collective will take this up together with communities in the Netherlands and Suriname. Sranan Story Collective and the Suriname Time Machine are made possible by the Huygens Institute, the KNAW (Citizen Science Incubator), Stichting Pica and the KB, National Library of the Netherlands.',
     sscLink: 'Visit Sranan Story Collective',
+    photos: [
+      {
+        src: '/images/ssc-lancering-2026/talkshow.webp',
+        width: 1400,
+        height: 686,
+        caption:
+          'Talk show with (from left) Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien Fooh and Uriël Sabajo, hosted by Dewi van Leeuwen Sastromedjo (right).',
+      },
+      {
+        src: '/images/ssc-lancering-2026/mingoen-djasmadi.webp',
+        width: 1400,
+        height: 1050,
+        caption:
+          'Hariëtte Mingoen (left), chair of STICHJI, and Lisa Djasmadi. Hariëtte shows earrings of Surinamese gold, an heirloom from her mother.',
+      },
+      {
+        src: '/images/ssc-lancering-2026/brave-lalbahadoersing.webp',
+        width: 1400,
+        height: 1050,
+        caption:
+          'Ruben Brave (left) and Bikram Lalbahadoersing. Ruben shows a collage of his daughters with a peacock flower by Maria Sibylla Merian.',
+      },
+      {
+        src: '/images/ssc-lancering-2026/badloe-sjaarda.webp',
+        width: 1400,
+        height: 870,
+        caption:
+          'Sharmila Badloe and Jan Sjaarda. Jan compiled a book of photographs his father took in Suriname in the 1950s and 1960s.',
+      },
+    ],
     earlierTitle: 'Earlier this month',
     items: [
       {
@@ -116,6 +178,26 @@ export function EventAnnouncement({ locale }: { locale: HomeLocale }) {
             ↗
           </span>
         </a>
+
+        <ul className="mt-6 grid gap-6 sm:grid-cols-2">
+          {copy.photos.map((photo) => (
+            <li key={photo.src} className="min-w-0">
+              <figure>
+                <Image
+                  src={photo.src}
+                  alt=""
+                  width={photo.width}
+                  height={photo.height}
+                  sizes="(min-width: 640px) 50vw, 100vw"
+                  className="h-auto w-full border border-ink/10"
+                />
+                <figcaption className="mt-2 text-sm leading-6 text-ink/80">
+                  {photo.caption}
+                </figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
 
         <h3 className="mt-8 text-lg font-semibold text-ink">
           {copy.earlierTitle}
