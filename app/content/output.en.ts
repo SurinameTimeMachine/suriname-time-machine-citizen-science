@@ -41,13 +41,11 @@ export const outputEn: OutputContent = {
       id: 'ssc-lancering-2026',
       title: 'Sranan Story Collective launch',
       description:
-        'Sranan Story Collective is launching together with Suriname Time Machine, with a talk show, networking and drinks. Registration via the home page.',
-      href: '/en#ssc-lancering',
+        'Sranan Story Collective launched together with Suriname Time Machine, with a talk show, networking and drinks.',
       category: 'events',
       date: '29 November 2026 · 14:00–17:30',
       isoDate: '2026-11-29',
       venue: 'Zandkasteel, Amsterdam-Zuidoost',
-      upcoming: true,
     },
     {
       id: 'hackalod-2026-i-was-here',
@@ -184,7 +182,6 @@ export const outputEn: OutputContent = {
       isoDate: '2026-11-26',
       speakers: 'Julienne Fabias, Lianne Leonora, Thunnis van Oort',
       venue: 'NDE conference 2026, Munthuys, Utrecht',
-      upcoming: true,
     },
     {
       id: 'geobuzz-2026',
