@@ -30,7 +30,7 @@ const newsCopy: Record<
     label: 'Nieuws · november 2026',
     title: 'Sranan Story Collective gelanceerd',
     intro:
-      'Op zondag 29 november lanceerden Sranan Story Collective en de Suriname Time Machine samen het collectief, in het Zandkasteel in Amsterdam-Zuidoost. Bezoekers brachten een voorwerp mee dat hen met Suriname verbindt, en daarover ontstonden meteen gesprekken. Zulke voorwerpen en de verhalen erachter vullen het officiële koloniale archief aan. In de talkshow ging het over de gaten in dat archief, en dus ook in de Suriname Time Machine, en over manieren om ze te vullen: vooral met mondelinge geschiedenis, maar ook met bijvoorbeeld dansliederen. Sranan Story Collective gaat daar samen met gemeenschappen in Nederland en Suriname mee aan de slag.',
+      'Op zondag 29 november lanceerden Sranan Story Collective en de Suriname Time Machine samen het collectief, in het Zandkasteel in Amsterdam-Zuidoost. Bezoekers brachten een voorwerp mee dat hen met Suriname verbindt, en daarover ontstonden meteen gesprekken. Zulke voorwerpen en de verhalen erachter vullen het officiële koloniale archief aan. In de talkshow ging het over de gaten in dat archief, en dus ook in de Suriname Time Machine, en over manieren om ze te vullen: vooral met mondelinge geschiedenis, maar ook met bijvoorbeeld dansliederen. Sranan Story Collective gaat daar samen met gemeenschappen in Nederland en Suriname mee aan de slag. Sranan Story Collective en de Suriname Time Machine worden mogelijk gemaakt door de KNAW (Citizen Science Incubator) en Stichting Pica, vanuit het Huygens Instituut.',
     sscLink: 'Naar Sranan Story Collective',
     earlierTitle: 'Eerder deze maand',
     items: [
@@ -58,7 +58,7 @@ const newsCopy: Record<
     label: 'News · November 2026',
     title: 'Sranan Story Collective launched',
     intro:
-      'On Sunday 29 November, Sranan Story Collective and the Suriname Time Machine launched the collective together at Zandkasteel in Amsterdam-Zuidoost. Visitors brought an object that connects them to Suriname, and conversations started straight away. Such objects and the stories behind them complement the official colonial archive. The talk show discussed the gaps in that archive, and therefore also in the Suriname Time Machine, and ways to fill them: above all through oral history, but also through sources such as dance songs. Sranan Story Collective will take this up together with communities in the Netherlands and Suriname.',
+      'On Sunday 29 November, Sranan Story Collective and the Suriname Time Machine launched the collective together at Zandkasteel in Amsterdam-Zuidoost. Visitors brought an object that connects them to Suriname, and conversations started straight away. Such objects and the stories behind them complement the official colonial archive. The talk show discussed the gaps in that archive, and therefore also in the Suriname Time Machine, and ways to fill them: above all through oral history, but also through sources such as dance songs. Sranan Story Collective will take this up together with communities in the Netherlands and Suriname. Sranan Story Collective and the Suriname Time Machine are made possible by the KNAW (Citizen Science Incubator) and Stichting Pica, and are based at the Huygens Institute.',
     sscLink: 'Visit Sranan Story Collective',
     earlierTitle: 'Earlier this month',
     items: [
