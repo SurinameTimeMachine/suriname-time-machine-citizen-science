@@ -41,13 +41,12 @@ export const outputNl: OutputContent = {
       id: 'ssc-lancering-2026',
       title: 'Lancering Sranan Story Collective',
       description:
-        'Samen met Suriname Time Machine lanceert Sranan Story Collective het nieuwe collectief, met een talkshow, ontmoetingen en een afsluitende borrel. Aanmelden kan via de homepage.',
-      href: '/#ssc-lancering',
+        'Sranan Story Collective en de Suriname Time Machine lanceerden samen het collectief, met een presentatie over de Suriname Time Machine, gesprekken tussen bezoekers over een voorwerp dat hen met Suriname verbindt, een talkshow en een borrel.',
+      href: 'https://srananstorycollective.com',
       category: 'events',
-      date: '29 november 2026 · 14:00–17:30',
+      date: '29 november 2026',
       isoDate: '2026-11-29',
       venue: 'Zandkasteel, Amsterdam-Zuidoost',
-      upcoming: true,
     },
     {
       id: 'hackalod-2026-i-was-here',
@@ -177,14 +176,13 @@ export const outputNl: OutputContent = {
       id: 'nde-conferentie-2026',
       title: 'Erfgoed en onderzoek: een droomhuwelijk',
       description:
-        'Deelsessie op de NDE-conferentie ‘Wie schrijft geschiedenis?’ met Julienne Fabias (Nationaal Archief Curaçao) en Lianne Leonora (Mongui Maduro Library). Thunnis van Oort spreekt vanuit het onderzoeksperspectief: de Suriname Time Machine als gebruiker van erfgoedbronnen, en de vraag waar verrijkingen van onderzoekers en vrijwilligers bewaard kunnen worden als de erfgoedinstelling dat zelf niet kan.',
+        'Deelsessie op de NDE-conferentie ‘Wie schrijft geschiedenis?’ met Julienne Fabias (Nationaal Archief Curaçao) en Lianne Leonora (Mongui Maduro Library). Thunnis van Oort sprak vanuit het onderzoeksperspectief: de Suriname Time Machine als gebruiker van erfgoedbronnen, en de vraag waar verrijkingen van onderzoekers en vrijwilligers bewaard kunnen worden als de erfgoedinstelling dat zelf niet kan.',
       href: 'https://netwerkdigitaalerfgoed.nl/conferentie-wie-schrijft-geschiedenis/programma-26-november/',
       category: 'presentations',
       date: '26 november 2026',
       isoDate: '2026-11-26',
       speakers: 'Julienne Fabias, Lianne Leonora, Thunnis van Oort',
       venue: 'NDE-conferentie 2026, Munthuys, Utrecht',
-      upcoming: true,
     },
     {
       id: 'geobuzz-2026',
