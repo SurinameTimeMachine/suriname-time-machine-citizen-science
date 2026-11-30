@@ -40,7 +40,7 @@ const newsCopy: Record<
         width: 1400,
         height: 686,
         caption:
-          'Talkshow met (v.l.n.r.) Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien Fooh en Uriël Sabajo, onder leiding van Dewi van Leeuwen Sastromedjo (r).',
+          'Talkshow met (v.l.n.r.) Uriël Sabajo, Jonathan Tjien Fooh, Carlo Hoop en Ragna Indra Heidweiler, met rechts moderator Dewi van Leeuwen Sastromedjo.',
       },
       {
         src: '/images/ssc-lancering-2026/mingoen-djasmadi.webp',
@@ -98,7 +98,7 @@ const newsCopy: Record<
         width: 1400,
         height: 686,
         caption:
-          'Talk show with (from left) Ragna Indra Heidweiler, Carlo Hoop, Jonathan Tjien Fooh and Uriël Sabajo, hosted by Dewi van Leeuwen Sastromedjo (right).',
+          'Talk show with (from left) Uriël Sabajo, Jonathan Tjien Fooh, Carlo Hoop and Ragna Indra Heidweiler, with host Dewi van Leeuwen Sastromedjo on the right.',
       },
       {
         src: '/images/ssc-lancering-2026/mingoen-djasmadi.webp',
