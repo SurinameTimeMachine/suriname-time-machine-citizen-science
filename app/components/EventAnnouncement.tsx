@@ -12,6 +12,7 @@ type NewsItem = {
   text: string;
   linkLabel: string;
   href: string;
+  photo?: { src: string; width: number; height: number; caption: string };
 };
 
 const newsCopy: Record<
@@ -79,6 +80,13 @@ const newsCopy: Record<
         isoDate: '2026-11-26',
         title: 'Erfgoed en onderzoek op de NDE-conferentie',
         text: 'Op de conferentie ‘Wie schrijft geschiedenis?’ van het Netwerk Digitaal Erfgoed in Utrecht sprak Thunnis van Oort met Julienne Fabias (Nationaal Archief Curaçao) en Lianne Leonora (Mongui Maduro Library). Zijn vraag: waar bewaren we wat onderzoekers en vrijwilligers aan erfgoed toevoegen, zoals koppelingen, transcripties en annotaties?',
+        photo: {
+          src: '/images/nde-2026-podium.webp',
+          width: 1400,
+          height: 1054,
+          caption:
+            'Thunnis van Oort op de NDE-conferentie in Utrecht, met de kaartviewer van de Suriname Time Machine: plantages langs de Commewijne.',
+        },
         linkLabel: 'Programma van de conferentie',
         href: 'https://netwerkdigitaalerfgoed.nl/conferentie-wie-schrijft-geschiedenis/programma-26-november/',
       },
@@ -137,6 +145,13 @@ const newsCopy: Record<
         isoDate: '2026-11-26',
         title: 'Heritage and research at the NDE conference',
         text: 'At the Dutch Digital Heritage Network conference ‘Who writes history?’ in Utrecht, Thunnis van Oort spoke with Julienne Fabias (National Archives of Curaçao) and Lianne Leonora (Mongui Maduro Library). His question: where do we keep what researchers and volunteers add to heritage, such as links, transcriptions and annotations?',
+        photo: {
+          src: '/images/nde-2026-podium.webp',
+          width: 1400,
+          height: 1054,
+          caption:
+            'Thunnis van Oort at the NDE conference in Utrecht, showing the Suriname Time Machine map viewer: plantations along the Commewijne river.',
+        },
         linkLabel: 'Conference programme (Dutch)',
         href: 'https://netwerkdigitaalerfgoed.nl/conferentie-wie-schrijft-geschiedenis/programma-26-november/',
       },
@@ -202,7 +217,7 @@ export function EventAnnouncement({ locale }: { locale: HomeLocale }) {
         <h3 className="mt-8 text-lg font-semibold text-ink">
           {copy.earlierTitle}
         </h3>
-        <ul className="mt-4 grid gap-6 md:grid-cols-2">
+        <ul className="mt-4 grid items-start gap-6 md:grid-cols-2">
           {copy.items.map((item) => (
             <li
               key={item.isoDate}
@@ -216,6 +231,21 @@ export function EventAnnouncement({ locale }: { locale: HomeLocale }) {
               </time>
               <span className="block font-semibold text-ink">{item.title}</span>
               <span className="mt-1 block text-ink/85">{item.text}</span>
+              {item.photo ? (
+                <figure className="mt-3">
+                  <Image
+                    src={item.photo.src}
+                    alt=""
+                    width={item.photo.width}
+                    height={item.photo.height}
+                    sizes="(min-width: 768px) 50vw, 100vw"
+                    className="h-auto w-full border border-ink/10"
+                  />
+                  <figcaption className="mt-2 text-sm leading-6 text-ink/80">
+                    {item.photo.caption}
+                  </figcaption>
+                </figure>
+              ) : null}
               <a href={item.href} className={linkClass}>
                 {item.linkLabel}
               </a>
