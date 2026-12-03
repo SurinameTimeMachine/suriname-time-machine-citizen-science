@@ -112,6 +112,22 @@ export const outputEn: OutputContent = {
 
     // ── Scientific Articles & Book Chapters ─────────────────────────────
     {
+      id: 'jsdp-enslaved-pico-forthcoming',
+      title:
+        'Modelling the enslaved as historical persons using the Persons in Context (PiCo) model: The development of “enslaved-PiCo”',
+      description:
+        'Article on enslaved-PiCo, an extension of the Persons in Context model for describing enslaved people as historical persons. Submitted to the Journal of Slavery and Data Preservation; the article is under peer review.',
+      href: 'https://jsdp.enslaved.org/',
+      category: 'articles',
+      date: 'Forthcoming',
+      isoDate: '2026-12-31',
+      authors:
+        'Mourits, R.J., Pepping, K., van Oort, T., Konings, P. & van Duijvenvoorde, B.',
+      venue:
+        'Journal of Slavery and Data Preservation (submitted, under peer review)',
+      upcoming: true,
+    },
+    {
       id: 'dsh-curacao-entity-extraction',
       title:
         'Defeating the Haystack: lessons learned from extracting entities from Dutch Curaçao civil certificates, 1879–1949',
