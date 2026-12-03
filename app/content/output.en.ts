@@ -223,6 +223,55 @@ export const outputEn: OutputContent = {
         'Summer School Data Analysis (Anton de Kom University of Suriname)',
     },
     {
+      id: 'stadsherstel-surinaamse-maanden-2026',
+      title: 'Surinaamse Maanden: Presentatie Sranan Story Collective',
+      description:
+        'Presentation of the Sranan Story Collective at the closing benefit event of the Surinaamse Maanden (Surinamese Months).',
+      category: 'presentations',
+      date: '31 July 2026',
+      isoDate: '2026-07-31',
+      speakers: 'Thunnis van Oort, Angelique Hoogmoed',
+      venue:
+        'Surinaamse Maanden Closing Benefit Event, Stadsherstel Amsterdam (Vondelkerk)',
+    },
+    {
+      id: 'ssg-lezing-2026-09',
+      title:
+        'Suriname Time Machine & Sranan Story Collective: naar een rijkere verbinding tussen digitaal erfgoed en gebruikersgemeenschappen',
+      description:
+        'Online lecture for the Foundation for Surinamese Genealogy (Stichting voor Surinaamse Genealogie) on the Suriname Time Machine and the Sranan Story Collective.',
+      category: 'presentations',
+      date: '19 September 2026',
+      isoDate: '2026-09-19',
+      speakers: 'Thunnis van Oort, Angelique Hoogmoed',
+      venue: 'Online lecture, Stichting voor Surinaamse Genealogie (SSG)',
+    },
+    {
+      id: 'ssg-geletterdheid-2025-12',
+      title:
+        'Lezen en schrijven na de slavernij: geletterdheid in Paramaribo (1828-1921)',
+      description:
+        'Online lecture (in Dutch) for the Foundation for Surinamese Genealogy (Stichting voor Surinaamse Genealogie) on literacy in Paramaribo, based on the Suriname civil registry datasets. The meeting was attended by 70 participants in the Netherlands, Suriname and Curaçao.',
+      category: 'presentations',
+      date: 'December 2025',
+      isoDate: '2025-12-01',
+      speakers: 'Thunnis van Oort, Matthias Rosenbaum-Feldbrügge',
+      venue: 'Online meeting, Stichting voor Surinaamse Genealogie (SSG)',
+    },
+    {
+      id: 'fugitives-from-slavery-copenhagen-2026',
+      title:
+        'The Suriname Time Machine. Digital Heritage Infrastructure for a Colonial Society',
+      description:
+        'Presentation on the Suriname Time Machine at the Fugitives from Slavery workshop (6–7 August 2026).',
+      category: 'presentations',
+      date: '6 August 2026',
+      isoDate: '2026-08-06',
+      speakers: 'Thunnis van Oort',
+      venue:
+        'Fugitives from Slavery Workshop, Saxo Institute, University of Copenhagen',
+    },
+    {
       id: 'hdsc-deelnemersbijeenkomst-2026',
       title:
         'Suriname Time Machine & Sranan Story Collective: voortbouwen en verbinden',
@@ -357,13 +406,14 @@ export const outputEn: OutputContent = {
       id: 'enslaved-historical-persons-2025',
       title: 'Modelling the Enslaved as Historical Persons',
       description:
-        'Academic talk on modelling enslaved people as historical persons within the PiCo framework, presented at a dedicated research event.',
+        'Academic talk on modelling enslaved people as historical persons within the PiCo framework.',
       href: 'https://pure.knaw.nl/portal/en/activities/modelling-the-enslaved-as-historical-persons/',
       category: 'presentations',
-      date: 'November 2025',
-      isoDate: '2025-11-20',
+      date: 'September 2025',
+      isoDate: '2025-09-17',
       authors:
         'Mourits, R., van Oort, T., Pepping, K., Konings, P. & van Duijvenvoorde, B.',
+      venue: 'IX Simpósio Nacional de História das Populações (online, Brazil)',
     },
     {
       id: 'slave-demography-2025',
@@ -372,13 +422,28 @@ export const outputEn: OutputContent = {
         'Academic presentation discussing new demographic findings from the Suriname slave registers, presented by a multi-institutional team of researchers.',
       href: 'https://pure.knaw.nl/portal/en/activities/new-findings-in-the-slave-demography-of-suriname/',
       category: 'presentations',
-      date: 'September 2025',
-      isoDate: '2025-09-17',
+      date: 'November 2025',
+      isoDate: '2025-11-20',
       authors:
         'Kok, J., Quanjer, B., Rosenbaum-Feldbrügge, M., van Oort, T., Van Galen, C., MacDonald, A. & Mourits, R.',
+      venue: 'Social Science History Association (SSHA), United States',
     },
 
     // ── Published Data ──────────────────────────────────────────────────
+    {
+      id: 'gis-plantages-kaart-van-suriname-1930',
+      title:
+        'Vectorization of the Kaart van Suriname (Bakhuis and De Quant, 1930)',
+      description:
+        'GIS dataset with a vectorization of the Kaart van Suriname (Map of Suriname) by L.A. Bakhuis and W. de Quant (1930): a vector layer of the Surinamese plantation landscape. Published in the HDSC collection on DataverseNL under CC BY-NC-SA 4.0.',
+      href: 'https://doi.org/10.34894/TE6FXN',
+      category: 'data',
+      date: '27 July 2026',
+      isoDate: '2026-07-27',
+      authors: 'van Oort, T., van der Werf, H. & van Galen, C.',
+      venue: 'DataverseNL',
+      doi: '10.34894/TE6FXN',
+    },
     {
       id: 'locatiepunten-paramaribo-1885',
       title: 'Paramaribo historical address locations, 1885',
