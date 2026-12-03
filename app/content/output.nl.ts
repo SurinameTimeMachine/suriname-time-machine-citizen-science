@@ -112,6 +112,20 @@ export const outputNl: OutputContent = {
 
     // ── Wetenschappelijke Artikelen & Boekhoofstukken ───────────────────
     {
+      id: 'brill-lives-in-slavery-forced-to-move',
+      title:
+        'Forced to Move: a Historical Network Analysis of Enslaved Labour Transfers and the Modernisation of Surinamese Sugar Plantations (1851–1863)',
+      description:
+        'Boekhoofdstuk over de gedwongen overplaatsing van tot slaaf gemaakte mensen tussen Surinaamse plantages en de modernisering van suikerplantages, met historische netwerkanalyse van de slavenregisters.',
+      category: 'articles',
+      date: 'Verwacht voorjaar 2027',
+      isoDate: '2027-03-01',
+      authors: 'van Oort, T. & van Galen, C.',
+      venue:
+        'In: C. van Galen, M. Groenewoud, T. van Oort, B. Quanjer & M. Rosenbaum-Feldbrügge (red.), Lives in Slavery: Exploring the Slave Registers of Suriname and the Dutch Caribbean, 1826-1863 (Brill)',
+      upcoming: true,
+    },
+    {
       id: 'jsdp-enslaved-pico-forthcoming',
       title:
         'Modelling the enslaved as historical persons using the Persons in Context (PiCo) model: The development of “enslaved-PiCo”',
