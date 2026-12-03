@@ -230,7 +230,7 @@ export const outputEn: OutputContent = {
       category: 'presentations',
       date: '31 July 2026',
       isoDate: '2026-07-31',
-      speakers: 'Thunnis van Oort, A. Hoogmoed',
+      speakers: 'Thunnis van Oort, Angelique Hoogmoed',
       venue:
         'Surinaamse Maanden Closing Benefit Event, Stadsherstel Amsterdam (Vondelkerk)',
     },
@@ -243,19 +243,20 @@ export const outputEn: OutputContent = {
       category: 'presentations',
       date: '19 September 2026',
       isoDate: '2026-09-19',
-      speakers: 'Thunnis van Oort, A. Hoogmoed',
+      speakers: 'Thunnis van Oort, Angelique Hoogmoed',
       venue: 'Online lecture, Stichting voor Surinaamse Genealogie (SSG)',
     },
     {
-      id: 'ssg-voordracht-2025-12',
-      title: 'Online talk for the Stichting Surinaamse Genealogie',
+      id: 'ssg-geletterdheid-2025-12',
+      title:
+        'Lezen en schrijven na de slavernij: geletterdheid in Paramaribo (1828-1921)',
       description:
-        'Online talk for members of the Foundation for Surinamese Genealogy (Stichting Surinaamse Genealogie), based on the Suriname civil registry datasets.',
+        'Online lecture (in Dutch) for the Foundation for Surinamese Genealogy (Stichting voor Surinaamse Genealogie) on literacy in Paramaribo, based on the Suriname civil registry datasets. The meeting was attended by 70 participants in the Netherlands, Suriname and Curaçao.',
       category: 'presentations',
       date: 'December 2025',
       isoDate: '2025-12-01',
-      speakers: 'Thunnis van Oort',
-      venue: 'Online, Stichting Surinaamse Genealogie (SSG)',
+      speakers: 'Thunnis van Oort, Matthias Rosenbaum-Feldbrügge',
+      venue: 'Online meeting, Stichting voor Surinaamse Genealogie (SSG)',
     },
     {
       id: 'fugitives-from-slavery-copenhagen-2026',
