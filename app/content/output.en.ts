@@ -406,13 +406,14 @@ export const outputEn: OutputContent = {
       id: 'enslaved-historical-persons-2025',
       title: 'Modelling the Enslaved as Historical Persons',
       description:
-        'Academic talk on modelling enslaved people as historical persons within the PiCo framework, presented at a dedicated research event.',
+        'Academic talk on modelling enslaved people as historical persons within the PiCo framework.',
       href: 'https://pure.knaw.nl/portal/en/activities/modelling-the-enslaved-as-historical-persons/',
       category: 'presentations',
-      date: 'November 2025',
-      isoDate: '2025-11-20',
+      date: 'September 2025',
+      isoDate: '2025-09-17',
       authors:
         'Mourits, R., van Oort, T., Pepping, K., Konings, P. & van Duijvenvoorde, B.',
+      venue: 'IX Simpósio Nacional de História das Populações (online, Brazil)',
     },
     {
       id: 'slave-demography-2025',
@@ -421,10 +422,11 @@ export const outputEn: OutputContent = {
         'Academic presentation discussing new demographic findings from the Suriname slave registers, presented by a multi-institutional team of researchers.',
       href: 'https://pure.knaw.nl/portal/en/activities/new-findings-in-the-slave-demography-of-suriname/',
       category: 'presentations',
-      date: 'September 2025',
-      isoDate: '2025-09-17',
+      date: 'November 2025',
+      isoDate: '2025-11-20',
       authors:
         'Kok, J., Quanjer, B., Rosenbaum-Feldbrügge, M., van Oort, T., Van Galen, C., MacDonald, A. & Mourits, R.',
+      venue: 'Social Science History Association (SSHA), United States',
     },
 
     // ── Published Data ──────────────────────────────────────────────────
