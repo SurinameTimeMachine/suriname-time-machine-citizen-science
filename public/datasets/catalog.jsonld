@@ -581,6 +581,158 @@
           ]
         }
       ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.34894/TE6FXN",
+      "identifier": "https://doi.org/10.34894/TE6FXN",
+      "name": [
+        {
+          "@value": "Vectorization of the Kaart van Suriname (Bakhuis and De Quant, 1930)",
+          "@language": "en"
+        },
+        {
+          "@value": "Vectorisatie van de Kaart van Suriname (Bakhuis en De Quant, 1930)",
+          "@language": "nl"
+        }
+      ],
+      "description": [
+        {
+          "@value": "Vectorization of the map 'Kaart van Suriname' compiled by L.A. Bakhuis and W. de Quant (1930): plantations, places, rivers and roads as GeoJSON, with the georeferenced map sheets.",
+          "@language": "en"
+        },
+        {
+          "@value": "Vectorisatie van de 'Kaart van Suriname' van L.A. Bakhuis en W. de Quant (1930): plantages, plaatsen, rivieren en wegen als GeoJSON, met de gegeorefereerde kaartbladen.",
+          "@language": "nl"
+        }
+      ],
+      "version": "1",
+      "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "datePublished": "2026-07-27",
+      "inLanguage": [
+        "en"
+      ],
+      "keywords": [
+        "Suriname",
+        "plantages",
+        "historische GIS",
+        "kaarten",
+        "1930"
+      ],
+      "spatialCoverage": {
+        "@id": "http://www.wikidata.org/entity/Q730"
+      },
+      "temporalCoverage": "1930",
+      "mainEntityOfPage": "https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/TE6FXN",
+      "creator": [
+        {
+          "@type": "Person",
+          "@id": "https://orcid.org/0000-0001-8912-0508",
+          "name": [
+            {
+              "@value": "Thunnis van Oort",
+              "@language": "nl"
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://surinametijdmachine.org/datasets/catalog.jsonld#person-hinke-van-der-werf",
+          "name": [
+            {
+              "@value": "Hinke van der Werf",
+              "@language": "nl"
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://orcid.org/0000-0003-1423-0686",
+          "name": [
+            {
+              "@value": "Coen van Galen",
+              "@language": "nl"
+            }
+          ]
+        }
+      ],
+      "publisher": {
+        "@id": "https://ror.org/016xsfp80",
+        "@type": "Organization",
+        "name": [
+          {
+            "@value": "Radboud Universiteit (Historische Database van Suriname en de Cariben)",
+            "@language": "nl"
+          }
+        ],
+        "url": "https://www.ru.nl/onderzoek/onderzoeksprojecten/historische-database-van-suriname-en-de-cariben",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "name": [
+            {
+              "@value": "Thunnis van Oort",
+              "@language": "nl"
+            }
+          ],
+          "email": "thunnis.van.oort@huygens.knaw.nl"
+        }
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "name": [
+          {
+            "@value": "Thunnis van Oort",
+            "@language": "nl"
+          }
+        ],
+        "email": "thunnis.van.oort@huygens.knaw.nl"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://dataverse.nl/api/access/datafile/656688",
+          "encodingFormat": "application/geo+json",
+          "name": [
+            {
+              "@value": "plantations.geojson",
+              "@language": "en"
+            }
+          ]
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://dataverse.nl/api/access/datafile/656697",
+          "encodingFormat": "application/geo+json",
+          "name": [
+            {
+              "@value": "places.geojson",
+              "@language": "en"
+            }
+          ]
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://dataverse.nl/api/access/datafile/656700",
+          "encodingFormat": "application/geo+json",
+          "name": [
+            {
+              "@value": "rivers.geojson",
+              "@language": "en"
+            }
+          ]
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://dataverse.nl/api/access/datafile/656694",
+          "encodingFormat": "application/geo+json",
+          "name": [
+            {
+              "@value": "roads.geojson",
+              "@language": "en"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
