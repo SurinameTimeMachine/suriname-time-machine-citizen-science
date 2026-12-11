@@ -5,7 +5,7 @@ export const citizenScienceEn: CitizenScienceContent = {
   seo: {
     title: 'Participatory Science | Suriname Time Machine',
     description:
-      'Join hands-on workshops and events organized by the Suriname Time Machine: georeferencing historic maps, enriching Wikidata, and annotating archival sources together.',
+      'Reports and materials from workshops and events organized by the Suriname Time Machine: georeferencing historic maps, enriching Wikidata, and annotating maps.',
     openGraphLocale: 'en_US',
   },
   ui: {
@@ -19,11 +19,11 @@ export const citizenScienceEn: CitizenScienceContent = {
     hero: {
       tagline: 'Suriname Time Machine',
       title: 'Participatory Science & Events',
-      lead: 'Contribute to historical research through hands-on workshops, mapathons, and collaborative data sessions. Everyone can help unlock the past.',
+      lead: 'Contribute to historical research through workshops, mapathons, and collaborative data sessions. Read how past sessions went and find the materials to continue on your own.',
     },
     sections: {
       partners: 'Participating Organizations',
-      workshops: 'Workshop Tables',
+      workshops: 'Workshop tables and materials',
     },
     footer: {
       coordinatorLine: 'Project coordinator',
@@ -36,17 +36,18 @@ export const citizenScienceEn: CitizenScienceContent = {
       event: {
         title: 'Mapathon: Maps as a Source for Surinamese History',
         description:
-          'The university libraries of Amsterdam and Leiden hold rich collections of historic Surinamese maps. These contain valuable data about plantations, rivers, streets, and buildings. During this Mapathon we will digitally capture that information, laying a foundation for linking it with other sources such as images and digitized documents about the people who lived there. There are different activities, suitable for both beginners and experienced tech enthusiasts. We provide coffee, tea, and drinks at the closing get-together. Just bring your laptop.',
+          'On 9 March 2026, students, researchers, heritage professionals and other interested people came to the Bushuis of the University of Amsterdam for the first Suriname Time Machine mapathon. Interest was so high that we filled two rooms. At several workshop tables, participants worked with historic maps of Suriname from the collections of the Allard Pierson, Leiden University Library and the Nationaal Archief. They georeferenced maps in Allmaps, enriched Wikidata with information on plantations and heritage sites, and annotated handwritten information on the maps with re:Charted. Together we laid a foundation for linking other sources, such as images and documents about the people who lived there. The materials from the workshop tables remain available below, so anyone can continue working with them.',
         date: '9 March 2026',
         isoDate: '2026-03-09',
         time: '13:00 – 18:00',
         location:
           'Bushuis / Oost-Indisch Huis, Kloveniersburgwal 48, Amsterdam',
         locationHref:
-          'https://amsterdamhumanitieshub.nl/shared/locaties/nl/binnenstad/bushuis.html',
+          'https://www.uva.nl/contact/locaties/bushuisoost-indisch-huis',
         externalEventHref:
-          'https://amsterdamhumanitieshub.nl/gedeelde-content/evenementen/2026/03/mapathon-surinaamse-geschiedenis.html',
-        externalEventLabel: 'Event page at Amsterdam Humanities Hub',
+          'https://www.uva.nl/nieuws/2026/een-web-van-kaarten-en-verhalen-brengt-het-verleden-tot-leven',
+        externalEventLabel:
+          'Report on the mapathon by the University of Amsterdam (in Dutch)',
       },
       partners: [
         {

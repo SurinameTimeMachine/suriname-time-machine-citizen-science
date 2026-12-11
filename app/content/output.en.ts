@@ -597,23 +597,12 @@ export const outputEn: OutputContent = {
       id: 'uva-kaarten-verhalen-2026',
       title: 'A Web of Maps and Stories Brings the Past to Life',
       description:
-        'Media article from the University of Amsterdam Faculty of Humanities about the Suriname Time Machine mapathon and collaborative historical mapping practices.',
-      href: 'https://www.uva.nl/shared-content/faculteiten/nl/faculteit-der-geesteswetenschappen/nieuws/2026/03/een-web-van-kaarten-en-verhalen-brengt-het-verleden-tot-leven.html',
+        'Media article from the University of Amsterdam Faculty of Humanities about the Suriname Time Machine mapathon and collaborative historical mapping practices. Also published by the Amsterdam Humanities Hub.',
+      href: 'https://www.uva.nl/nieuws/2026/een-web-van-kaarten-en-verhalen-brengt-het-verleden-tot-leven',
       category: 'media',
       date: 'March 2026',
       isoDate: '2026-03-18',
       venue: 'University of Amsterdam',
-    },
-    {
-      id: 'ahh-kaarten-verhalen',
-      title: 'A Web of Maps and Stories Brings the Past to Life',
-      description:
-        'Article on the Amsterdam Humanities Hub about the Suriname Time Machine mapathon at the UvA Bushuis, where a diverse group of participants georeferenced and annotated historical maps of Suriname using open tools such as Allmaps.',
-      href: 'https://amsterdamhumanitieshub.nl/shared/faculteiten/nl/faculteit-der-geesteswetenschappen/nieuws/2026/03/een-web-van-kaarten-en-verhalen-brengt-het-verleden-tot-leven.html',
-      category: 'media',
-      date: '18 March 2026',
-      isoDate: '2026-03-18',
-      venue: 'Amsterdam Humanities Hub',
     },
     {
       id: 'curacao-nu-wijkregisters',
