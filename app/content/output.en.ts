@@ -444,7 +444,7 @@ export const outputEn: OutputContent = {
       isoDate: '2025-11-20',
       authors:
         'Mourits, R., van Oort, T., Pepping, K., Konings, P. & van Duijvenvoorde, B.',
-      venue: 'Social Science History Association (SSHA), United States',
+      venue: 'Social Science History Association (SSHA), Chicago, United States',
     },
     {
       id: 'slave-demography-2025',
@@ -458,7 +458,7 @@ export const outputEn: OutputContent = {
       authors:
         'Kok, J., Quanjer, B., Rosenbaum-Feldbrügge, M., van Oort, T., Van Galen, C., MacDonald, A. & Mourits, R.',
       venue:
-        'IX Simpósio Nacional de História das Populações: Demografia Histórica e História das Populações na Era das Humanidades Digitais, Brazil (presented by J. Kok on behalf of the team)',
+        'IX Simpósio Nacional de História das Populações: Demografia Histórica e História das Populações na Era das Humanidades Digitais, Campinas, Brazil (presented by J. Kok on behalf of the team)',
     },
 
     // ── Published Data ──────────────────────────────────────────────────
