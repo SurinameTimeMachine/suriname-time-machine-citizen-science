@@ -204,9 +204,10 @@ export const outputEn: OutputContent = {
     // ── Presentations ───────────────────────────────────────────────────
     {
       id: 'nde-conferentie-2026',
-      title: 'Heritage and research: a match made in heaven (Dutch)',
+      title:
+        'How do we preserve enrichments of digital heritage? Annotations on digital heritage material from the Suriname Time Machine (Dutch)',
       description:
-        'Break-out session at the Dutch Digital Heritage Network (NDE) conference ‘Who writes history?’ with Julienne Fabias (National Archives of Curaçao) and Lianne Leonora (Mongui Maduro Library). Thunnis van Oort spoke from the research perspective: the Suriname Time Machine as a user of heritage sources, and where enrichments by researchers and volunteers can be kept when heritage institutions cannot store them themselves.',
+        'Presentation in the break-out session ‘Heritage and research: a match made in heaven’ at the Dutch Digital Heritage Network (NDE) conference ‘Who writes history?’, with Julienne Fabias (National Archives of Curaçao) and Lianne Leonora (Mongui Maduro Library). Thunnis van Oort spoke from the research perspective: the Suriname Time Machine as a user of heritage sources, and where enrichments by researchers and volunteers can be kept when heritage institutions cannot store them themselves.',
       href: 'https://netwerkdigitaalerfgoed.nl/conferentie-wie-schrijft-geschiedenis/programma-26-november/',
       category: 'presentations',
       date: '26 November 2026',
@@ -260,7 +261,7 @@ export const outputEn: OutputContent = {
       category: 'presentations',
       date: '31 July 2026',
       isoDate: '2026-07-31',
-      speakers: 'Thunnis van Oort, Angelique Hoogmoed',
+      speakers: 'Thunnis van Oort, Angelique Hoogmoed, Sharmila Badloe',
       venue:
         'Surinaamse Maanden Closing Benefit Event, Stadsherstel Amsterdam (Vondelkerk)',
     },
@@ -283,8 +284,8 @@ export const outputEn: OutputContent = {
       description:
         'Online lecture (in Dutch) for the Foundation for Surinamese Genealogy (Stichting voor Surinaamse Genealogie) on literacy in Paramaribo, based on the Suriname civil registry datasets. The meeting was attended by 70 participants in the Netherlands, Suriname and Curaçao.',
       category: 'presentations',
-      date: 'December 2025',
-      isoDate: '2025-12-01',
+      date: '6 December 2025',
+      isoDate: '2025-12-06',
       speakers: 'Thunnis van Oort, Matthias Rosenbaum-Feldbrügge',
       venue: 'Online meeting, Stichting voor Surinaamse Genealogie (SSG)',
     },
@@ -439,11 +440,11 @@ export const outputEn: OutputContent = {
         'Academic talk on modelling enslaved people as historical persons within the PiCo framework.',
       href: 'https://pure.knaw.nl/portal/en/activities/modelling-the-enslaved-as-historical-persons/',
       category: 'presentations',
-      date: 'September 2025',
-      isoDate: '2025-09-17',
+      date: '20 November 2025',
+      isoDate: '2025-11-20',
       authors:
         'Mourits, R., van Oort, T., Pepping, K., Konings, P. & van Duijvenvoorde, B.',
-      venue: 'IX Simpósio Nacional de História das Populações (online, Brazil)',
+      venue: 'Social Science History Association (SSHA), Chicago, United States',
     },
     {
       id: 'slave-demography-2025',
@@ -452,11 +453,12 @@ export const outputEn: OutputContent = {
         'Academic presentation discussing new demographic findings from the Suriname slave registers, presented by a multi-institutional team of researchers.',
       href: 'https://pure.knaw.nl/portal/en/activities/new-findings-in-the-slave-demography-of-suriname/',
       category: 'presentations',
-      date: 'November 2025',
-      isoDate: '2025-11-20',
+      date: '17 September 2025',
+      isoDate: '2025-09-17',
       authors:
         'Kok, J., Quanjer, B., Rosenbaum-Feldbrügge, M., van Oort, T., Van Galen, C., MacDonald, A. & Mourits, R.',
-      venue: 'Social Science History Association (SSHA), United States',
+      venue:
+        'IX Simpósio Nacional de História das Populações: Demografia Histórica e História das Populações na Era das Humanidades Digitais, Campinas, Brazil (presented by J. Kok on behalf of the team)',
     },
 
     // ── Published Data ──────────────────────────────────────────────────
@@ -569,6 +571,19 @@ export const outputEn: OutputContent = {
       isoDate: '2026-11-16',
       venue: 'Huygens Institute',
       mediaType: 'News item',
+    },
+    {
+      id: 'dwt-his-her-tori-2026',
+      title:
+        'Presentatie elfde editie ‘His/Her Tori’: Via bioscoopcultuur een inkijk in de Surinaamse samenleving (Dutch)',
+      description:
+        'Report in de Ware Tijd on the launch of His/HerTori 11, the special issue on cinema and film-going culture in Suriname, at the Institute for Social Research (IMWO) building in Paramaribo. The issue builds on research by Thunnis van Oort and Jerry Egger.',
+      href: 'https://dwtonline.com/presentatie-elfde-editie-his-her-tori-via-bioscoopcultuur-een-inkijk-in-de-surinaamse-samenleving/',
+      category: 'media',
+      date: '8 October 2026',
+      isoDate: '2026-10-08',
+      venue: 'de Ware Tijd (Euritha Tjan A Way)',
+      mediaType: 'Newspaper article',
     },
     {
       id: 'abc-suriname-workshop-2026',
