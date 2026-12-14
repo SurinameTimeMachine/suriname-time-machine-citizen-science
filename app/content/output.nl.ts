@@ -204,9 +204,10 @@ export const outputNl: OutputContent = {
     // ── Presentaties ────────────────────────────────────────────────────
     {
       id: 'nde-conferentie-2026',
-      title: 'Erfgoed en onderzoek: een droomhuwelijk',
+      title:
+        'Hoe bewaren we verrijkingen van digitaal erfgoed? Annotaties op digitale erfgoedmateriaal uit de Suriname Time Machine',
       description:
-        'Deelsessie op de NDE-conferentie ‘Wie schrijft geschiedenis?’ met Julienne Fabias (Nationaal Archief Curaçao) en Lianne Leonora (Mongui Maduro Library). Thunnis van Oort sprak vanuit het onderzoeksperspectief: de Suriname Time Machine als gebruiker van erfgoedbronnen, en de vraag waar verrijkingen van onderzoekers en vrijwilligers bewaard kunnen worden als de erfgoedinstelling dat zelf niet kan.',
+        'Presentatie in de deelsessie ‘Erfgoed en onderzoek: een droomhuwelijk’ op de NDE-conferentie ‘Wie schrijft geschiedenis?’, met Julienne Fabias (Nationaal Archief Curaçao) en Lianne Leonora (Mongui Maduro Library). Thunnis van Oort sprak vanuit het onderzoeksperspectief: de Suriname Time Machine als gebruiker van erfgoedbronnen, en de vraag waar verrijkingen van onderzoekers en vrijwilligers bewaard kunnen worden als de erfgoedinstelling dat zelf niet kan.',
       href: 'https://netwerkdigitaalerfgoed.nl/conferentie-wie-schrijft-geschiedenis/programma-26-november/',
       category: 'presentations',
       date: '26 november 2026',
@@ -260,7 +261,7 @@ export const outputNl: OutputContent = {
       category: 'presentations',
       date: '31 juli 2026',
       isoDate: '2026-07-31',
-      speakers: 'Thunnis van Oort, Angelique Hoogmoed',
+      speakers: 'Thunnis van Oort, Angelique Hoogmoed, Sharmila Badloe',
       venue:
         'Surinaamse Maanden Closing Benefit Event, Stadsherstel Amsterdam (Vondelkerk)',
     },

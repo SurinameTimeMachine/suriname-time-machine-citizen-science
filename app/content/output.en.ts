@@ -204,9 +204,10 @@ export const outputEn: OutputContent = {
     // ── Presentations ───────────────────────────────────────────────────
     {
       id: 'nde-conferentie-2026',
-      title: 'Heritage and research: a match made in heaven (Dutch)',
+      title:
+        'How do we preserve enrichments of digital heritage? Annotations on digital heritage material from the Suriname Time Machine (Dutch)',
       description:
-        'Break-out session at the Dutch Digital Heritage Network (NDE) conference ‘Who writes history?’ with Julienne Fabias (National Archives of Curaçao) and Lianne Leonora (Mongui Maduro Library). Thunnis van Oort spoke from the research perspective: the Suriname Time Machine as a user of heritage sources, and where enrichments by researchers and volunteers can be kept when heritage institutions cannot store them themselves.',
+        'Presentation in the break-out session ‘Heritage and research: a match made in heaven’ at the Dutch Digital Heritage Network (NDE) conference ‘Who writes history?’, with Julienne Fabias (National Archives of Curaçao) and Lianne Leonora (Mongui Maduro Library). Thunnis van Oort spoke from the research perspective: the Suriname Time Machine as a user of heritage sources, and where enrichments by researchers and volunteers can be kept when heritage institutions cannot store them themselves.',
       href: 'https://netwerkdigitaalerfgoed.nl/conferentie-wie-schrijft-geschiedenis/programma-26-november/',
       category: 'presentations',
       date: '26 November 2026',
@@ -260,7 +261,7 @@ export const outputEn: OutputContent = {
       category: 'presentations',
       date: '31 July 2026',
       isoDate: '2026-07-31',
-      speakers: 'Thunnis van Oort, Angelique Hoogmoed',
+      speakers: 'Thunnis van Oort, Angelique Hoogmoed, Sharmila Badloe',
       venue:
         'Surinaamse Maanden Closing Benefit Event, Stadsherstel Amsterdam (Vondelkerk)',
     },
