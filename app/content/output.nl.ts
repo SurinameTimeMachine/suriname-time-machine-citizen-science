@@ -573,6 +573,19 @@ export const outputNl: OutputContent = {
       mediaType: 'Nieuwsbericht',
     },
     {
+      id: 'dwt-his-her-tori-2026',
+      title:
+        'Presentatie elfde editie ‘His/Her Tori’: Via bioscoopcultuur een inkijk in de Surinaamse samenleving',
+      description:
+        'Verslag in de Ware Tijd van de presentatie van His/HerTori 11, het themanummer over cinema en bioscoopcultuur in Suriname, in het gebouw van het Instituut voor Maatschappijwetenschappelijk Onderzoek in Paramaribo. Het nummer bouwt voort op onderzoek van Thunnis van Oort en Jerry Egger.',
+      href: 'https://dwtonline.com/presentatie-elfde-editie-his-her-tori-via-bioscoopcultuur-een-inkijk-in-de-surinaamse-samenleving/',
+      category: 'media',
+      date: '8 oktober 2026',
+      isoDate: '2026-10-08',
+      venue: 'de Ware Tijd (Euritha Tjan A Way)',
+      mediaType: 'Krantenartikel',
+    },
+    {
       id: 'abc-suriname-workshop-2026',
       title: 'Nationaal Archief presenteert: workshop Suriname Time Machine',
       description:
