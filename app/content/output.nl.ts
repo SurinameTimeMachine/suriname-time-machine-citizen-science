@@ -284,8 +284,8 @@ export const outputNl: OutputContent = {
       description:
         'Online lezing voor de Stichting voor Surinaamse Genealogie over geletterdheid in Paramaribo, op basis van de datasets van de Burgerlijke Stand van Suriname. De bijeenkomst werd gevolgd door 70 deelnemers in Nederland, Suriname en op Curaçao.',
       category: 'presentations',
-      date: 'December 2025',
-      isoDate: '2025-12-01',
+      date: '6 december 2025',
+      isoDate: '2025-12-06',
       speakers: 'Thunnis van Oort, Matthias Rosenbaum-Feldbrügge',
       venue: 'Online bijeenkomst Stichting voor Surinaamse Genealogie (SSG)',
     },
