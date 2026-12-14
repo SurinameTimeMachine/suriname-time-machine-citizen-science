@@ -454,8 +454,8 @@ export const outputNl: OutputContent = {
         'Academische presentatie over nieuwe demografische bevindingen uit de Surinaamse slavenregisters, gepresenteerd door een multi-institutioneel onderzoeksteam.',
       href: 'https://pure.knaw.nl/portal/en/activities/new-findings-in-the-slave-demography-of-suriname/',
       category: 'presentations',
-      date: 'November 2025',
-      isoDate: '2025-11-20',
+      date: '17 september 2025',
+      isoDate: '2025-09-17',
       authors:
         'Kok, J., Quanjer, B., Rosenbaum-Feldbrügge, M., van Oort, T., Van Galen, C., MacDonald, A. & Mourits, R.',
       venue: 'Social Science History Association (SSHA), Verenigde Staten',
