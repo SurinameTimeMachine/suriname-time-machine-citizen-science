@@ -440,11 +440,11 @@ export const outputEn: OutputContent = {
         'Academic talk on modelling enslaved people as historical persons within the PiCo framework.',
       href: 'https://pure.knaw.nl/portal/en/activities/modelling-the-enslaved-as-historical-persons/',
       category: 'presentations',
-      date: 'September 2025',
-      isoDate: '2025-09-17',
+      date: '20 November 2025',
+      isoDate: '2025-11-20',
       authors:
         'Mourits, R., van Oort, T., Pepping, K., Konings, P. & van Duijvenvoorde, B.',
-      venue: 'IX Simpósio Nacional de História das Populações (online, Brazil)',
+      venue: 'Social Science History Association (SSHA), United States',
     },
     {
       id: 'slave-demography-2025',
@@ -457,7 +457,8 @@ export const outputEn: OutputContent = {
       isoDate: '2025-09-17',
       authors:
         'Kok, J., Quanjer, B., Rosenbaum-Feldbrügge, M., van Oort, T., Van Galen, C., MacDonald, A. & Mourits, R.',
-      venue: 'Social Science History Association (SSHA), United States',
+      venue:
+        'IX Simpósio Nacional de História das Populações: Demografia Histórica e História das Populações na Era das Humanidades Digitais, Brazil (presented by J. Kok on behalf of the team)',
     },
 
     // ── Published Data ──────────────────────────────────────────────────
